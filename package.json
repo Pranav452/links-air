@@ -1,0 +1,27 @@
+{
+  "name": "links-air-import",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3240",
+    "build": "next build",
+    "start": "next start -p 3240"
+  },
+  "dependencies": {
+    "mssql": "^12.8.4",
+    "next": "16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "swr": "^2.5.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/mssql": "^12.3.2",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5"
+  }
+}
